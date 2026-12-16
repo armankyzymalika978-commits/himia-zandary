@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Химиядағы негізгі заңдар</title>
+<style>
+:root{--navy:#10233f;--blue:#176b87;--cyan:#55c2c7;--cream:#f5f7fb;--ink:#17263c}
+*{box-sizing:border-box}body{margin:0;font-family:Arial, sans-serif;background:#0b1830;color:var(--ink)}
+.deck{min-height:100vh;display:flex;align-items:center;justify-content:center;padding:24px}
+.slide{display:none;width:min(1100px,96vw);min-height:min(650px,88vh);background:linear-gradient(135deg,#fff 0%,#f0f7fb 100%);border-radius:24px;padding:clamp(26px,5vw,64px);box-shadow:0 24px 70px #0006;position:relative;overflow:hidden}
+.slide.active{display:flex;flex-direction:column;justify-content:center}
+.slide:after{content:"";position:absolute;width:320px;height:320px;border-radius:50%;background:#55c2c71c;right:-110px;top:-120px}
+.kicker{color:var(--blue);font-weight:700;letter-spacing:2px;text-transform:uppercase;font-size:14px}
+h1{font-size:clamp(36px,6vw,66px);line-height:1.05;color:var(--navy);margin:18px 0}
+h2{font-size:clamp(28px,4vw,44px);color:var(--navy);margin:10px 0 24px}
+p,li{font-size:clamp(18px,2vw,23px);line-height:1.5}
+ul{padding-left:28px}.subtitle{font-size:clamp(20px,2.5vw,28px);color:#476078;max-width:800px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin-top:18px}
+.card{background:white;border:1px solid #dce8ef;border-radius:16px;padding:20px;box-shadow:0 8px 24px #1231}
+.card strong{display:block;color:var(--blue);font-size:20px;margin-bottom:8px}
+.formula{font-size:clamp(28px,4vw,42px);font-weight:800;color:#087e83;background:#e4f7f5;border-radius:16px;padding:18px 24px;display:inline-block;margin:12px 0}
+.note{background:#fff6df;border-left:5px solid #e5aa36;padding:16px 20px;border-radius:8px;margin-top:16px;font-size:18px}
+.controls{position:fixed;bottom:18px;left:0;right:0;display:flex;justify-content:center;align-items:center;gap:14px;color:white;z-index:5}
+button{border:0;border-radius:999px;background:#55c2c7;color:#08243b;font-weight:700;padding:12px 22px;font-size:16px;cursor:pointer}
+button:disabled{opacity:.4;cursor:not-allowed}.count{min-width:70px;text-align:center;font-weight:700}
+.small{font-size:16px;color:#587086}.accent{color:#087e83;font-weight:700}
+@media(max-width:600px){.deck{padding:10px}.slide{min-height:82vh;padding:24px}.controls{bottom:8px}.controls button{padding:10px 15px}}
+</style>
+</head>
+<body>
+<div class="deck">
+<section class="slide active">
+<div class="kicker">Химия · 8-сынып</div>
+<h1>Химиядағы негізгі заңдар</h1>
+<p class="subtitle">Зат массасының сақталу заңы және оның химиялық реакциялардағы маңызы</p>
+<div class="grid">
+<div class="card"><strong>Сабақ мақсаты</strong>Химия заңдарын түсіну және есептерде қолдану.</div>
+<div class="card"><strong>Ұзақтығы</strong>40 минут</div>
+</div>
+<p class="small">Орындаған: ____________________</p>
+</section>
+<section class="slide">
+<div class="kicker">1-бөлім · Кіріспе</div><h2>Химия заңдары дегеніміз не?</h2>
+<p>Химия заңдары заттардың құрамы, құрылысы және химиялық реакциялардың жүру заңдылықтарын сипаттайды.</p>
+<div class="grid">
+<div class="card"><strong>Зат массасының сақталу заңы</strong>Реакция кезінде жалпы масса сақталады.</div>
+<div class="card"><strong>Құрам тұрақтылық заңы</strong>Таза қосылыстың құрамы тұрақты болады.</div>
+<div class="card"><strong>Еселік қатынастар заңы</strong>Элементтер бірнеше қосылыс түзгенде массалар қарапайым бүтін сандар қатынасында болады.</div>
+</div>
+</section>
+<section class="slide">
+<div class="kicker">2-бөлім · Негізгі заң</div><h2>Зат массасының сақталу заңы</h2>
+<p>Химиялық реакцияға дейінгі заттардың жалпы массасы реакциядан кейін түзілген заттардың жалпы массасына тең.</p>
+<div class="formula">m(реагенттер) = m(өнімдер)</div>
+<p>Химиялық реакция кезінде атомдар жойылмайды және жаңадан пайда болмайды, тек қайта топтасады.</p>
+</section>
+<section class="slide">
+<div class="kicker">3-бөлім · Мысал</div><h2>Заңды есеп арқылы түсіну</h2>
+<p>12 г көміртек 32 г оттекпен толық әрекеттеседі. Қанша грамм көмірқышқыл газы түзіледі?</p>
+<div class="formula">12 г + 32 г = 44 г</div>
+<p class="accent">Жауабы: 44 г көмірқышқыл газы түзіледі.</p>
+<div class="note">Масса сақталады: бастапқы заттардың массасы өнімнің массасына тең.</div>
+</section>
+<section class="slide">
+<div class="kicker">4-бөлім · Қысқа эксперимент</div><h2>Ас содасы мен сірке суы</h2>
+<ul>
+<li>Жабылатын ыдысқа аз мөлшерде сірке суын құйыңыз.</li>
+<li>Ас содасын кішкентай шарға немесе қағазға салып, ыдысқа түсіріңіз.</li>
+<li>Ыдысты мықтап жауып, реакцияны бақылаңыз.</li>
+<li>Таразыда жабық жүйенің массасын реакцияға дейін және кейін салыстырыңыз.</li>
+</ul>
+<div class="note">Қауіпсіздік: тәжірибені мұғалімнің бақылауымен орындаңыз. Ыдысты ашпаңыз және қысым жиналуына жол бермеңіз.</div>
+</section>
+<section class="slide">
+<div class="kicker">5-бөлім · Практика</div><h2>Өзіңді тексер!</h2>
+<div class="card"><strong>1-тапсырма</strong>10 г сутек 80 г оттекпен әрекеттессе, түзілетін судың массасы қанша?</div>
+<div class="card"><strong>2-тапсырма</strong>Реакцияға дейінгі заттардың жалпы массасы 25 г. Реакциядан кейінгі өнімдердің жалпы массасы қандай болады?</div>
+<p class="small">Жауаптары: 90 г және 25 г.</p>
+</section>
+<section class="slide">
+<div class="kicker">6-бөлім · Қорытынды</div><h2>Бүгін не үйрендік?</h2>
+<ul>
+<li>Химия заңдары химиялық құбылыстарды түсіндіреді.</li>
+<li>Зат массасының сақталу заңы бойынша жалпы масса өзгермейді.</li>
+<li>Бұл заң химиялық теңдеулер мен есептерді орындауда қолданылады.</li>
+</ul>
+<div class="formula">m(реагенттер) = m(өнімдер)</div>
+</section>
+<section class="slide">
+<div class="kicker">Үй тапсырмасы</div><h2>Білімді бекіту</h2>
+<p>1. Зат массасының сақталу заңын өз сөзіңмен түсіндір.</p>
+<p>2. 15 г зат 25 г затпен толық әрекеттесіп, бір ғана өнім түзсе, өнімнің массасын есепте.</p>
+<p>3. Химия заңдарының күнделікті өмірдегі немесе өндірістегі қолданылуына бір мысал келтір.</p>
+<div class="note">Назарларыңызға рақмет!</div>
+<p class="small">Пайдаланылған әдебиеттер: 8-сынып химия оқулығы; мектеп химия курсының оқу материалдары.</p>
+</section>
+</div>
+<div class="controls"><button id="prev" onclick="move(-1)">← Артқа</button><span class="count" id="count">1 / 8</span><button id="next" onclick="move(1)">Келесі →</button></div>
+<script>
+const slides=[...document.querySelectorAll('.slide')];let current=0;
+function show(){slides.forEach((s,i)=>s.classList.toggle('active',i===current));document.getElementById('count').textContent=(current+1)+' / '+slides.length;document.getElementById('prev').disabled=current===0;document.getElementById('next').disabled=current===slides.length-1}
+function move(n){current=Math.max(0,Math.min(slides.length-1,current+n));show()}
+document.addEventListener('keydown',e=>{if(e.key==='ArrowRight')move(1);if(e.key==='ArrowLeft')move(-1)});show();
+</script>
+</body>
+</html>
